@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>ADEX</title>
+    <link rel="stylesheet" href="ADEX.css">
+  </head>
+  <body>
+    <div class="title">
+      <div class="togBut">🔼</div>
+      <div class="heading">
+        <div class="img-cont">
+          <img class="aces-img" src="aces.jpg">
+        </div>
+        <h2>ATTENDANCE ACES</h2>
+      </div>
+      <br><br>
+      <div class="input-fl">
+        <form>
+          <select class="input-field">
+            <option>PHY121</option>
+            <option>CHM121</option>
+            <option>MAT121</option>
+            <option>PHY121</option>
+            <option>PHY122</option>
+            <option>GET121</option>
+            <option>CPE121</option>
+            <option>GST121</option>
+          </select>
+          
+          <input type="date" id="date-input1" >
+          <input type="date" id="date-input2" >
+          
+        </form>
+      </div>
+      <div id="task">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/></svg>
+      </div>
+      
+    </div>
+   
+    <div class="containe">
+      <button class="present">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5eda67" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M5.5 21a7 7 0 0 1 13 0"></path><polyline points="16 16 18 18 22 14"></polyline></svg>Present
+      </button>
+      
+      <button class="absent">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"></circle><path d="M5.5 21a7 7 0 0 1 13 0"></path><line x1="15" y1="15" x2="21" y2="21"></line><line x1="21" y1="15" x2="15" y2="21"></line></svg>Absent
+      </button>
+    </div>
+    
+    <div class="adexDispy">
+      
+    </div>
+    <div class="feedback-section">
+      <button class="feedback-cancle">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="cancel-icon"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <h2>Send us your Feedback</h2>
+      <div id="feedback-form">
+        <p class="input-name" contenteditable="true">Enter name</p>
+        <p class="input-email" contenteditable="true">Enter email</p>
+    
+        <textarea class="form-text" name="message" rows='10' cols='40' required placeholder="Your Feedback..." ></textarea>
+        
+      </div>
+       <button type="submit" class="feedback-button" >Send<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="yellow" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+    </div>
+    <div class="bottom">
+      <button class="button get-attendance-btn" id="class">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-3-3.87"></path><path d="M4 21v-2a4 4 0 0 1 3-3.87"></path><circle cx="12" cy="7" r="4"></circle></svg>Class
+      </button>
+
+      <button id="print" onclick="printAttendance()" ><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M19 8h-1v-5h-12v5h-1c-1.104 0-2 .896-2 2v7h4v4h10v-4h4v-7c0-1.104-.896-2-2-2zm-5 10h-4v-4h4v4zm-7-8v-5h10v5h-10zm12 7h-2v-3h-12v3h-2v-5h16v5z"/></svg>Print
+      </button>
+      
+      <button id="download" onclick="downloadAttendance()"><svg xmlns="http://www.w3.org/2000/svg" height="20" width="20" fill="white" viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zm7-18v12l5-5h-3V4h-4v5H7l5 5V2z"/></svg>Download
+      </button>
+    </div>
+    <div class="toogle-task">
+      <p class="task-list">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+          <!-- Head (moved down slightly) --><circle cx="9" cy="6.5" r="3" />
+            <!-- Shoulders -->
+            <path d="M4 20c0-2.8 2.5-5 5.5-5s5.5 2.2 5.5 5" />
+            <!-- Plus Sign (Add) -->
+            <path d="M18 9v4M16 11h4" stroke-linecap="round" />
+            </svg>
+          <a href="ADEXmark.html">Add</a> 
+      </p>
+      <p class="task-list" id="review">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" width="25" height="25" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" /></svg>
+          review
+      </p>
+      <p class="task-list" id="portal">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width='25' height="25"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+        </svg>
+        Portal
+      </p>
+      <p class="task-list"><a id="link" href="AboutADEX.html">About ADEX</a></p>
+    </div>
+    
+    <div class="portal">
+      <h2>Portal Page</h2>
+      <p class="course" contenteditable></p>
+      <div><input type="number" placeholder="enter time interval in minutes" class="portal-interval" min="15" max="25" required></div>
+      <div class="task-but">
+        <button class="task-cancel">Cancle</button>
+        <button class="task-open">Open Portal</button>
+      </div>
+    </div>
+    
+    <div class="spinner-container" id="spinner">
+      <div class="spinner"></div>
+    </div>
+    <script type="module" src="fireConfig.js"></script>
+    <script type="module" src="ADEX.js"></script>
+  </body>
+</html>

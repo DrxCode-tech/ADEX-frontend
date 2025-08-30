@@ -1,0 +1,354 @@
+html, body {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.togBut{
+  position: fixed;
+  top: 7px;
+  right: 5px;
+  background-color: #0f4902;
+  font-size: 30px;
+}
+
+.title {
+  position: fixed;
+  top: 0;
+  left: 0;
+  backdrop-filter: blur(10px);
+  width: 100vw;
+  background-image: linear-gradient(green,#05da05);
+  height: 150px;
+  color: yellow;
+  transition-duration: 1s;
+  overflow: hidden;
+}
+
+.heading {
+  display: flex; /* Changed from grid to flex for better vertical alignment */
+  align-items: center;
+  height: 60px; /* Increased for better appearance */
+  padding: 0 0px;
+}
+
+.img-cont {
+  height: 100%;
+  width: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.aces-img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  border-radius: 5px; /* Optional: makes the image look neater */
+}
+
+h2 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.input-fl{
+  width: 100%;
+  height: 30px;
+  text-align: center;
+  font-size: 25px;
+}
+
+form{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  grid-column-gap: 5px;
+  width: 50%;
+  
+}
+#date-input1,#date-input2,.input-field{
+  display: inline-block;
+  background-color: #60dc44;
+  border-radius: 5px;
+  height: 20px;
+}
+
+
+.containe{
+  display: flex;
+  justify-content: space-between; /* Pushes buttons to the ends */
+  padding: 10px;
+  margin-top: 160px;
+}
+.present,.absent{
+  background-color: #237212;
+  color: yellow;
+  width: 115px;
+  height: 30px;
+  border-radius: 6px;
+}
+.present:hover,.absent:hover{
+  background-color: #1f4f14;
+}
+
+.adexDispy{
+  width: 90%;
+  height: 30em;
+  box-shadow: 3px 4px 5px 2px gray;
+  margin: auto auto;
+  padding: 5px;
+  overflow: scroll;
+}
+
+.bottom{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 4px;
+    height: 60px;
+    width: 100%;
+    background-color: #1f5c1c;
+    padding-top: 20px;
+  }
+  .button,#print,#download{
+    display: block;
+    height: 40px;
+    color: white;
+    font-size: 19px;
+    font-weight: 700;
+    border-radius: 10px;
+    background: linear-gradient(45deg,green,#04c004);
+  }
+  #class:hover{
+    background: #0a1de6;
+  }
+  #print:hover{
+    background: green;
+  }
+  #download:hover{
+    background: #c67600;
+  }
+  
+  button svg {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.feedback-cancle{
+  position: absolute;
+  top: 0;
+  right: 0;
+  color: reg;
+}
+.feedback-section{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #74f974;
+  width: 90%;
+  border-radius: 10px;
+  height: auto;
+  padding: 20px 10px;
+  z-index: 10;
+}
+.feedback-form{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 3px;
+  padding: 0;
+  margin: 0;
+}
+.inputs{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 40px;
+}
+.input-name,.input-email{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 5px;
+  width: 100%;
+  height: 20px;
+  background-color: white;
+  border-radius: 10px;
+}
+.feedback-button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  font-size: 20px;
+  font-weight: 700;
+  background-color: green;
+  color: white;
+  padding: 10px 5px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.cancle-icon:hover{
+  stroke: yellow;
+}
+
+.portal{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  width: 80%;
+  height: auto;
+  background: #74f974;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 10px;
+  border-radius: 15px;
+  gap: 15px;
+}
+.portal h2{
+  text-align: center;
+  color: green;
+  padding: 10px 5px;
+  border-radius: 10px;
+  box-shadow: 0 5px 8px 3px rgba(0,201,0,0.4);
+}
+.portal .course{
+  width: 80%;
+  height: 24px;
+  background: white;
+  overflow: hidden;
+  padding: 10px 5px;
+  font-size: 1.2em;
+}
+.portal div{
+  width: 80%;
+  height: 40px;
+  overflow: hidden;
+  padding: 10px 5px;
+}
+.portal div input{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  font-size: 1.2em;
+}
+.portal .task-but{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.portal .task-but button{
+  width: 40%;
+  height: 30px;
+  border-radius: 10px;
+  background-color: yellow;
+  font-size: 1.01em;
+  font-weight: 500;
+  user-select: none;
+}
+
+#task{
+  position: fixed;
+  top: 40.5px;
+  right: 3px;
+  z-index: 10;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  backdrop-filter: blur(10px);
+  color: yellow;
+  width: 30px;
+  height: 30px;
+  line-height: 30px;
+  padding: 3px;
+  text-align: center;
+  font-weight: 600;
+}
+#task:hover{
+  background-color: green;
+  color: yellow;
+}
+.toogle-task{
+  position: fixed;
+  top: 80px;
+  right: -5px;
+  z-index: 0;
+  background-color: white;
+  border-radius: 7px;
+  display: flex;
+  flex-direction: column;
+  width: 0;
+  height:auto;
+  color: green;
+  overflow-x: hidden;
+  transition-duration: 1s;
+}
+.toogle-task .task-list{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  font-size: 18px;
+  font-weight: 700;
+  
+}
+.task-list #link{
+  text-decoration: none;
+  color: green;
+}
+.task-list:hover,a:hover{
+  background: lightgray;
+}
+a{
+  text-decoration: none;
+  color: green;
+}
+
+.spinner-container{
+  display: none; /* Hidden by default, show when needed */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  
+}
+.spinner{
+  width: 38px;
+  height: 38px;
+  border: 6px solid #15e315; /* light green */
+  border-top-color: white; /* yellow */
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 700px){
+  .adexDispy{
+    height: 75vh;
+    width: 95%;
+  }
+  .bottom{
+    grid-gap: 10px;
+    height: 5vh;
+    font-size: 3.5em;
+    font-weight: 900;
+  }
+}
